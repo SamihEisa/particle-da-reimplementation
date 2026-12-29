@@ -37,18 +37,6 @@ The first three examples open Matplotlib figures. Close each figure to return to
 - `run_filter` repeats that update over a finite replay. Each model supplies the deterministic transition through `advance`. The current examples assume independent Gaussian noise, distinct coordinate observations, and a regular observation clock.
 - The Kalman reference uses the same transition and noise settings as the oscillator. The wave replay uses the same assimilation output for every publication schedule.
 
-## Move it to your GitHub account
-
-Create an **empty** repository named `particle-da-reimplementation` in your account. From the extracted project directory, initialise and push the files. Replace `YOUR-USERNAME` with your GitHub username.
-
-```bash
-git init -b main
-git add .
-git commit -m "Add particle data assimilation tutorial"
-git remote add origin https://github.com/YOUR-USERNAME/particle-da-reimplementation.git
-git push -u origin main
-```
-
 ## Source
 
 The tutorial is based on [Giles et al. (2024), *ParticleDA.jl v.1.0*](https://doi.org/10.5194/gmd-17-2427-2024). Compare the Python code with the original [Julia repository](https://github.com/Team-RADDISH/ParticleDA.jl) and its [filtering loop](https://github.com/Team-RADDISH/ParticleDA.jl/blob/main/src/ParticleDA.jl#L243-L331).
